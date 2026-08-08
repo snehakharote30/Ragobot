@@ -74,14 +74,9 @@ Our mission: **To make AI more human-centric by combining advanced language mode
 
 ---
 
-## 💼 Team
+## 💼 Developer
 
-- 👨‍💻 **Om Kumar Singh** – Lead Developer  
-- 🧑‍💻 Ashi Jain  
-- 🧑‍💻 Vansh Jain  
-- 🧑‍💻 Roshmik Agrawal  
-- 🧑‍💻 Aadish Chaturvedi  
-- 🧑‍💻 Shambhavi Dubey
+- 👨‍💻 **Sneha Bhushan Kharote
 
 ---
 
